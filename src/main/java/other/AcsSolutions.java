@@ -5,6 +5,9 @@ public class AcsSolutions {
 	public static void main(String[] args) {
 		
 		int rows =5,space, i,j,num;
+
+		System.out.println("Printing Pascal's Triangle");
+
 		for(i=0;i<rows;i++) {
 		
 			for(space = rows; space>i;space--) {
